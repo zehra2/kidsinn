@@ -351,7 +351,7 @@ export const PHASES = [
 export type PrintableItem = {
   id: string;
   title: string;
-  category: "Phonics & CVC" | "Reading Trackers" | "Coloring & Bookmarks" | "Classroom Packs";
+  category: "Phonics & CVC" | "Games & Activities" | "Reading Trackers" | "Coloring & Bookmarks" | "Classroom Packs";
   age: string;
   pages: number;
   description: string;
@@ -516,6 +516,292 @@ export const PRINTABLES: PrintableItem[] = [
     ],
     classroomTips: "Present during classroom end-of-month reading circles to celebrate every student's growth.",
     materialsNeeded: ["Heavy paper or cardstock", "Gold or colored pen for personalization"]
+  },
+  {
+    id: "christmas-cvc-word-match",
+    title: "Christmas CVC Word Match",
+    category: "Phonics & CVC",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free Christmas phonics worksheets: match CVC words (elf, log, hat, red, box, hot) to their Christmas pictures. Print free, no sign-up.",
+    color: "bg-[#ff3b1f]",
+    downloadUrl: "/downloads/printables/christmas-cvc-word-match.svg",
+    printableSvgPath: "/downloads/printables/christmas-cvc-word-match.svg",
+    features: ["6 Christmas CVC words to match", "Draw-a-line matching, no writing needed", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Matching a sounded-out word to a picture forces the child to blend before they guess — the picture confirms the blend, which is exactly how orthographic mapping forms.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Sound It Out", desc: "Point at ELF and stretch the sounds together: /e/ ... /l/ ... /f/. Then blend fast: 'elf!'" },
+      { step: "Step 2", title: "Find the Picture", desc: "Ask which picture the word names. Let your child hunt — do not point first." },
+      { step: "Step 3", title: "Draw the Line", desc: "Draw a line from the word to its picture. Wobbly lines count." },
+      { step: "Step 4", title: "Read Them Back", desc: "Read all six words again, fast. Celebrate the ones they now read without sounding out." }
+    ],
+    classroomTips: "Cut the word boxes and picture circles apart for a table-top matching game, or laminate and reuse with dry-erase markers.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["elf", "log", "hat", "red", "box", "hot"]
+  },
+  {
+    id: "christmas-beginning-sounds",
+    title: "Christmas Beginning Sounds",
+    category: "Phonics & CVC",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free Christmas phonics worksheets: say the Christmas picture and circle the letter it starts with — star, tree, stocking, gift, bell, snowman. Print free, no sign-up.",
+    color: "bg-[#2d8a4e]",
+    downloadUrl: "/downloads/printables/christmas-beginning-sounds.svg",
+    printableSvgPath: "/downloads/printables/christmas-beginning-sounds.svg",
+    features: ["6 Christmas pictures with letter choices", "Isolates the first sound — the first phonics skill", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Hearing the first sound in a word (phoneme isolation) is the earliest phonemic-awareness skill and the strongest predictor of early reading success.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the Picture", desc: "Point at the star and say it slowly together: 'ssss-tar'. Stretch the first sound." },
+      { step: "Step 2", title: "Say the Three Letters", desc: "Read the three letter choices out loud: S, T, R. Which one makes the /s/ sound?" },
+      { step: "Step 3", title: "Circle It", desc: "Circle the matching letter. If they pick the wrong one, say the sound again — never just correct it." },
+      { step: "Step 4", title: "Play It Backwards", desc: "Say a letter sound and ask your child to find a Christmas thing that starts with it." }
+    ],
+    classroomTips: "Use as a morning warm-up: one picture a day for a week, then the whole sheet as a Friday check.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["star", "tree", "stocking", "gift", "bell", "snowman"]
+  },
+  {
+    id: "christmas-ch-says-k-hunt",
+    title: "CH Says K Christmas Hunt",
+    category: "Phonics & CVC",
+    age: "Ages 5–7",
+    pages: 1,
+    description: "Free Christmas phonics worksheets: hunt the words where CH says /k/ — Christmas, choir, chorus, character — and leave the /ch/ words alone. Print free, no sign-up.",
+    color: "bg-[#196ecc]",
+    downloadUrl: "/downloads/printables/christmas-ch-says-k-hunt.svg",
+    printableSvgPath: "/downloads/printables/christmas-ch-says-k-hunt.svg",
+    features: ["10-word Christmas word hunt", "Teaches the CH-says-K rule with a memorable example", "Writing lines for the 4 K words", "Answer key for grown-ups included"],
+    pedagogyReason: "English reuses letter patterns for different sounds, and children who learn the exceptions as a pattern — CH says K in Greek-origin words like Christmas and school — stop guessing and start checking.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the Rule", desc: "CH usually says /ch/ like a train — but in Christmas it says /k/. Say 'Christmas' and 'chimney' back to back so they hear it." },
+      { step: "Step 2", title: "Hunt the K Words", desc: "Read each word aloud and circle the ones where CH says K. There are exactly 4." },
+      { step: "Step 3", title: "Write Them Down", desc: "Copy the 4 K words onto the lines. Saying the letters while writing cements the spelling." },
+      { step: "Step 4", title: "Test the Rule", desc: "Ask: does CH say K in 'school'? In 'chair'? The rule travels — that is the point." }
+    ],
+    classroomTips: "Follow with a class brainstorm: how many other CH-says-K words can they find (school, anchor, chemist, echo)?",
+    materialsNeeded: ["Printable sheet", "Pencil", "Highlighter for circling (optional)"],
+    targetWords: ["Christmas", "choir", "chorus", "character", "chimney", "chocolate"]
+  },
+  {
+    id: "christmas-rhyming-stockings",
+    title: "Christmas Rhyming Stockings",
+    category: "Phonics & CVC",
+    age: "Ages 5–7",
+    pages: 1,
+    description: "Free Christmas phonics worksheets: match each word to its rhyme and hang the pair in the stocking — star/car, tree/free, bell/shell, snow/go. Print free, no sign-up.",
+    color: "bg-[#bc3509]",
+    downloadUrl: "/downloads/printables/christmas-rhyming-stockings.svg",
+    printableSvgPath: "/downloads/printables/christmas-rhyming-stockings.svg",
+    features: ["6 rhyming pairs to match", "Draw-a-line matching with Christmas words", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Rhyming trains the ear to hear the rime — the vowel-plus-ending chunk of a word — which is the unit children actually use when they start decoding new words.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the First Word", desc: "Read STAR slowly, then stretch the ending: 'st-AR'. Rhymes live at the end of the word." },
+      { step: "Step 2", title: "Hunt the Rhyme", desc: "Read the right-hand words one by one. Which one ends with the same sound? Say both together to check." },
+      { step: "Step 3", title: "Draw the Line", desc: "Connect the pair. Silly voices allowed — rhymes are supposed to sound funny." },
+      { step: "Step 4", title: "Make Up One More", desc: "Ask for a new rhyme for one of the words, real or made up. 'Tree' rhymes with 'bee' — and with 'zree', too." }
+    ],
+    classroomTips: "Cut the pairs apart and play rhyming snap, or hang the matched pairs on a washing line as a display.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["star", "car", "tree", "free", "bell", "shell", "snow", "go", "light", "night", "gift", "lift"]
+  },
+  {
+    id: "christmas-trace-and-write",
+    title: "Christmas Trace and Write",
+    category: "Phonics & CVC",
+    age: "Ages 4–7",
+    pages: 1,
+    description: "Free Christmas phonics worksheets: trace Santa, sleigh, reindeer, stocking, present and Christmas, then write each word on the line. Print free, no sign-up.",
+    color: "bg-[#a8c4ff]",
+    downloadUrl: "/downloads/printables/christmas-trace-and-write.svg",
+    printableSvgPath: "/downloads/printables/christmas-trace-and-write.svg",
+    features: ["6 Christmas words to trace and write", "Dotted trace letters with writing lines", "Builds letter formation and spelling together", "Standard Letter / A4 format"],
+    pedagogyReason: "Tracing a word while saying its sounds links the hand to the ear: the motor memory of forming each letter reinforces the spelling far better than copying silently.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say It, Then Trace", desc: "Say the word first — 'SANTA' — then trace each dotted letter slowly, top to bottom." },
+      { step: "Step 2", title: "Name the Letters", desc: "Say each letter as you trace it: S-A-N-T-A. Naming while writing is the memory trick." },
+      { step: "Step 3", title: "Write It Yourself", desc: "Cover the traced word with your hand and write it on the line from memory. Wobbly is fine." },
+      { step: "Step 4", title: "Read It Back", desc: "Read the word you wrote. If a letter is missing, trace that word once more." }
+    ],
+    classroomTips: "Slide the sheet into a dry-erase pocket for daily handwriting practice, or use a thick crayon for younger hands.",
+    materialsNeeded: ["Printable sheet", "Pencil or thick crayon", "Dry-erase pocket (optional)"],
+    targetWords: ["Santa", "sleigh", "reindeer", "stocking", "present", "Christmas"]
+  },
+  {
+    id: "christmas-word-search",
+    title: "Christmas Word Search",
+    category: "Games & Activities",
+    age: "Ages 4–7",
+    pages: 1,
+    description: "Free screen-free Christmas activities printable: find 8 hidden Christmas words — Santa, star, tree, gift, bell, snow, elf and toy — in the word search grid. Print free, no sign-up.",
+    color: "bg-[#7c5cbf]",
+    downloadUrl: "/downloads/printables/christmas-word-search.svg",
+    printableSvgPath: "/downloads/printables/christmas-word-search.svg",
+    features: ["8 hidden Christmas words to find", "Words go across or down — no diagonals", "Tick-off word list with checkbox squares", "Answer key for grown-ups included"],
+    pedagogyReason: "A word search makes a child scan letter by letter instead of guessing from the first sound — that slow visual discrimination is the same skill they use to tell 'was' from 'saw' when reading.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the First Word", desc: "Read the first word on the list together — SANTA. Say it slowly, then find its first letter, S, in the grid." },
+      { step: "Step 2", title: "Look Across and Down", desc: "From the S, look across the row and down the column for A-N-T-A. Words only go across or down on this sheet." },
+      { step: "Step 3", title: "Circle and Tick", desc: "Circle the word in the grid, then tick it off the list. The tick is the reward — let them do it." },
+      { step: "Step 4", title: "Race the Last Word", desc: "When one word is left, race to find it first. Losing gracefully to a 5-year-old is optional." }
+    ],
+    classroomTips: "Laminate and reuse with dry-erase markers, or time the class and chart the fastest finders on the wall.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon", "Highlighter for circling (optional)"],
+    targetWords: ["Santa", "star", "tree", "gift", "bell", "snow", "elf", "toy"]
+  },
+  {
+    id: "bear-christmas-maze",
+    title: "Bear's Christmas Maze",
+    category: "Games & Activities",
+    age: "Ages 4–7",
+    pages: 1,
+    description: "Free screen-free Christmas activities printable: help Bear find his way through the maze to the presents. One real path, plenty of wrong turns. Print free, no sign-up.",
+    color: "bg-[#2d8a4e]",
+    downloadUrl: "/downloads/printables/bear-christmas-maze.svg",
+    printableSvgPath: "/downloads/printables/bear-christmas-maze.svg",
+    features: ["One solvable maze, drawn fresh by code", "Bear at the start, presents at the finish", "Dead ends that teach backtracking", "Full solution path in the grown-ups' answer key"],
+    pedagogyReason: "A maze is planning practice: the child has to hold a goal in mind, try a route, notice it fails, and go back — the same stop-and-rethink loop that fixes a misread word instead of guessing on.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Find Bear and the Presents", desc: "Point at Bear (top left) and the presents (bottom right). The job is to join them." },
+      { step: "Step 2", title: "Trace With a Finger First", desc: "Trace the route with a finger before any pencil touches the paper. Fingers forgive dead ends." },
+      { step: "Step 3", title: "Draw the Path", desc: "Draw the route in pencil. When they hit a dead end, celebrate the discovery — a dead end found is a route ruled out." },
+      { step: "Step 4", title: "Check the Answer Key", desc: "Compare with the grown-ups' key. If their path differs, trace it together and find where it went wrong." }
+    ],
+    classroomTips: "Use as a calm-down activity after lunch, or race in pairs with one child calling directions and the other drawing.",
+    materialsNeeded: ["Printable sheet", "Pencil"],
+    targetWords: ["Bear", "presents", "maze", "Christmas"]
+  },
+  {
+    id: "letter-to-santa",
+    title: "Letter to Santa",
+    category: "Games & Activities",
+    age: "Ages 4–7",
+    pages: 1,
+    description: "Free screen-free Christmas activities printable: a proper letter to Santa — name, age, what you have been good at, what you would love — plus a box to draw him a picture. Print free, no sign-up.",
+    color: "bg-[#bc3509]",
+    downloadUrl: "/downloads/printables/letter-to-santa.svg",
+    printableSvgPath: "/downloads/printables/letter-to-santa.svg",
+    features: ["Real letter format with prompts", "Writing lines for name, age and wishes", "Drawing box for a picture for Santa", "A keepsake to post or keep"],
+    pedagogyReason: "Writing for a real reader — Santa — is the strongest motivation a young writer gets. The prompts carry the structure, so the child supplies the thinking, which is exactly how writing confidence starts.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Talk First, Write Second", desc: "Ask the questions out loud before writing: what have you been good at this year? What would you love? Talk is the draft." },
+      { step: "Step 2", title: "Write It Together", desc: "Let your child write what they can and help with the rest. Sounding out 'Santa' together is phonics, not cheating." },
+      { step: "Step 3", title: "Draw the Picture", desc: "The drawing box is the best part — a picture for Santa is worth a paragraph, and it is theirs." },
+      { step: "Step 4", title: "Post It or Keep It", desc: "Post it, leave it by the fireplace, or keep it in the Christmas box. A letter that gets an answer — even a wink — gets written again next year." }
+    ],
+    classroomTips: "Set up a North Pole post box in the classroom and 'deliver' replies overnight for the morning.",
+    materialsNeeded: ["Printable sheet", "Pencil or pen", "Crayons for the drawing box", "Envelope (optional)"],
+    targetWords: ["Santa", "Christmas", "wish", "thank you"]
+  },
+  {
+    id: "gingerbread-cvc-starter",
+    title: "Gingerbread CVC Starter",
+    category: "Phonics & CVC",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free screen-free Christmas activities printable: finish six gingerbread CVC words — cat, dog, pig, hen, gum, jam — by circling the missing letter. Print free, no sign-up.",
+    color: "bg-[#8a5a2b]",
+    downloadUrl: "/downloads/printables/gingerbread-cvc-starter.svg",
+    printableSvgPath: "/downloads/printables/gingerbread-cvc-starter.svg",
+    features: ["6 real CVC words, one missing letter each", "Three letter choices per word", "Missing letter in every position — start, middle and end", "Answer key for grown-ups included"],
+    pedagogyReason: "A word with one letter missing forces the child to blend what is there and listen for what is not — the missing sound is found by the ear, not by guessing, which is the core of segmenting.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the Word With a Gap", desc: "Point at C _ T and say it with the gap: 'cuh — tuh'. Ask what sound belongs in the middle." },
+      { step: "Step 2", title: "Try Each Choice", desc: "Say all three choices in the gap — CET, CAT, CIT — and let the ear pick the real word. Nonsense words are funny, and funny is memorable." },
+      { step: "Step 3", title: "Circle and Read", desc: "Circle the missing letter, then read the whole word fast. The read-back is the payoff." },
+      { step: "Step 4", title: "Make One More", desc: "Ask for a new CVC word with a missing letter for you to solve. Teaching it back is the deepest learning." }
+    ],
+    classroomTips: "Cut the rows apart for a table-top game, or use as a five-minute starter before the main phonics lesson.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["cat", "dog", "pig", "hen", "gum", "jam"]
+  },
+  {
+    id: "gingerbread-cvc-words",
+    title: "Gingerbread CVC Words — 12 Festive Words to Read and Blend",
+    category: "Phonics & CVC",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free gingerbread CVC words worksheet: read 12 festive CVC words — cat, dog, pig, hen, gum, jam, map, bed, fox, sun, cup, bat — tapping each sound box as you go. Print free, no sign-up.",
+    color: "bg-[#8a5a2b]",
+    downloadUrl: "/downloads/printables/gingerbread-cvc-words.svg",
+    printableSvgPath: "/downloads/printables/gingerbread-cvc-words.svg",
+    features: ["12 real CVC words with sound boxes", "Gingerbread man on every card", "Tap-blend-read routine built in", "Answer key for grown-ups included"],
+    pedagogyReason: "Sound boxes make blending visible: the child taps one sound at a time, then sweeps across to read the whole word — the same routine the classroom uses, on words they already want to read.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Tap the Boxes", desc: "Point at the first card and tap each sound box: /k/ ... /ă/ ... /t/." },
+      { step: "Step 2", title: "Blend It Fast", desc: "Sweep a finger across the boxes and say the word fast: 'cat!'" },
+      { step: "Step 3", title: "Read All Twelve", desc: "Work through the whole sheet. The words get easier as the pattern clicks — celebrate the ones read without tapping." },
+      { step: "Step 4", title: "Make One More", desc: "Ask your child to invent a new CVC word for a thirteenth gingerbread man. Teaching it back is the deepest learning." }
+    ],
+    classroomTips: "Use as a December warm-up: one row a day for three days, then the whole sheet as a Friday check. Pairs with the gingerbread CVC starter for children who need the missing-letter step first.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["cat", "dog", "pig", "hen", "gum", "jam", "map", "bed", "fox", "sun", "cup", "bat"]
+  },
+  {
+    id: "blends-worksheets",
+    title: "Blends Worksheets — Beginning Blends BL, CL, FL",
+    category: "Phonics & CVC",
+    age: "Ages 5–7",
+    pages: 1,
+    description: "Free blends worksheets: match beginning blends BL, CL and FL to their word endings and read 9 real words — blue, black, block, clap, cloud, clip, flag, flower, fly. Print free, no sign-up.",
+    color: "bg-[#196ecc]",
+    downloadUrl: "/downloads/printables/blends-worksheets.svg",
+    printableSvgPath: "/downloads/printables/blends-worksheets.svg",
+    features: ["9 real words from the BL, CL, FL set", "Draw-a-line matching — no writing needed to start", "Write-the-word line on every row", "Answer key for grown-ups included"],
+    pedagogyReason: "A blend is two consonants keeping their own sounds while sharing one breath — children who can hear both sounds in 'bl' stop guessing the first letter and start reading the whole word.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the Ending", desc: "Read the ending out loud — '_UE'. What sound does it need at the front to make a real word?" },
+      { step: "Step 2", title: "Try Each Blend", desc: "Try all three blends in front of it: BL-AG, CL-AG, FL-AG. Only one makes a real word — FLAG. Let the ear decide." },
+      { step: "Step 3", title: "Draw the Line", desc: "Draw a line from the ending to its blend, then write the whole word on the line." },
+      { step: "Step 4", title: "Read Them Back", desc: "Read all nine words fast, with no stopping between the blend and the rest. That smooth read is the goal." }
+    ],
+    classroomTips: "Follow with a class brainstorm: how many more BL, CL and FL words can they find in the room (blue, black, block, clap, clip, flag, fly)?",
+    materialsNeeded: ["Printable sheet", "Pencil"],
+    targetWords: ["blue", "black", "block", "clap", "cloud", "clip", "flag", "flower", "fly"]
+  },
+  {
+    id: "beginning-sounds-worksheets",
+    title: "Beginning Sounds Worksheets — Say the Picture, Circle the First Letter",
+    category: "Phonics & CVC",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free beginning sounds worksheets: say the picture — sun, cat, dog, fish, bird, pig, moon, apple — and circle the letter it starts with. Print free, no sign-up.",
+    color: "bg-[#ff8c1a]",
+    downloadUrl: "/downloads/printables/beginning-sounds-worksheets.svg",
+    printableSvgPath: "/downloads/printables/beginning-sounds-worksheets.svg",
+    features: ["8 everyday pictures with letter choices", "Isolates the first sound — the first phonics skill", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Hearing the first sound in a word (phoneme isolation) is the earliest phonemic-awareness skill and the strongest predictor of early reading success — and doing it with pictures children can name keeps the focus on the sound, not the spelling.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the Picture", desc: "Point at the sun and say it slowly together: 'ssss-un'. Stretch the first sound so your child can hear it." },
+      { step: "Step 2", title: "Say the Three Letters", desc: "Read the three letter choices out loud: S, T, N. Which one makes the /s/ sound?" },
+      { step: "Step 3", title: "Circle It", desc: "Circle the matching letter. If they pick the wrong one, say the sound again — never just correct it." },
+      { step: "Step 4", title: "Play It Backwards", desc: "Say a letter sound and ask your child to find a picture on the sheet that starts with it — or something in the room." }
+    ],
+    classroomTips: "Use as a morning warm-up: one row a day for a week, then the whole sheet as a Friday check. Pairs with the Christmas beginning sounds sheet for children who know the routine.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["sun", "cat", "dog", "fish", "bird", "pig", "moon", "apple"]
+  },
+  {
+    id: "ck-ending-worksheets",
+    title: "-CK Words Worksheets — Circle the -CK Words and Write Them",
+    category: "Phonics & CVC",
+    age: "Ages 5–7",
+    pages: 1,
+    description: "Free -ck words worksheets: circle the 8 words that end in -CK — back, neck, sock, rock, duck, kick, lock, pack — then write them out. Print free, no sign-up.",
+    color: "bg-[#bc3509]",
+    downloadUrl: "/downloads/printables/ck-ending-worksheets.svg",
+    printableSvgPath: "/downloads/printables/ck-ending-worksheets.svg",
+    features: ["12-word hunt — 8 end in -CK, 4 do not", "Teaches the -CK-after-a-short-vowel rule", "Writing lines for all 8 -CK words", "Answer key for grown-ups included"],
+    pedagogyReason: "English spells the /k/ sound after a short vowel as -CK, not -K — and children who learn it as a rule stop guessing and start checking. Hunting the pattern in a mixed list forces the eye to read to the end of the word, which is exactly the habit that fixes careless misreading.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say the Rule", desc: "After a short vowel, /k/ is spelled CK — back, neck, sock. Say 'back' and 'bake' back to back so they hear the short vowel." },
+      { step: "Step 2", title: "Hunt the -CK Words", desc: "Read each word aloud and circle the ones that end in CK. There are exactly 8 — count them as you go." },
+      { step: "Step 3", title: "Write Them Down", desc: "Copy the 8 -CK words onto the lines. Saying the letters while writing cements the spelling." },
+      { step: "Step 4", title: "Test the Rule", desc: "Ask: does 'cat' end in CK? Does 'duck'? The rule travels — that is the point." }
+    ],
+    classroomTips: "Follow with a class brainstorm: how many more -CK words can they find (sick, luck, clock, truck, brick, snack)?",
+    materialsNeeded: ["Printable sheet", "Pencil"],
+    targetWords: ["back", "neck", "sock", "rock", "duck", "kick", "lock", "pack"]
   }
 ];
 
