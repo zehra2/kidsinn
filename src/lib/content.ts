@@ -218,7 +218,8 @@ export type StoryBlock =
   | { h: string }
   | { p: string }
   | { list: string[] }
-  | { tip: string };
+  | { tip: string }
+  | { downloads: { title: string; desc: string; href: string }[] };
 
 export type StoryPost = {
   slug: string;
@@ -336,16 +337,24 @@ export const STORIES: StoryPost[] = [
   },
   {
     slug: "screen-free-christmas-kit",
-    title: "The screen-free Christmas kit: 7 activities that beat the tablet",
-    dek: "The holidays are when screen time explodes — and when a simple box of paper, books and games beats it. Here is the kit, the plan, and why it works.",
-    date: "14 Nov",
-    datePublished: "2026-11-14",
+    title: "Screen free Christmas activities printable kit: 4 free sheets that beat the tablet",
+    dek: "Four free screen-free Christmas activities printables — a word search, a Bear maze, a letter to Santa and a gingerbread CVC starter — plus the kit that keeps children off screens all week. Print free, no sign-up, no email.",
+    date: "19 Nov",
+    datePublished: "2026-11-19",
     read: "6 min",
     tag: "Christmas",
     body: [
-      { p: "Christmas week is when screen time explodes. School is out, the house is full, the adults are busy, and the tablet becomes the babysitter — again. Parents feel it happening and hate it, but the alternative usually sounds like work: crafts that need supplies, games that need preparation, an afternoon plan nobody has time to make. So here is the whole thing, made in advance: a screen-free Christmas kit you can put together tonight from things you already have, built around the free printables and books on this site." },
+      { p: "Christmas week is when screen time explodes. School is out, the house is full, the adults are busy, and the tablet becomes the babysitter — again. Parents feel it happening and hate it, but the alternative usually sounds like work: crafts that need supplies, games that need preparation, an afternoon plan nobody has time to make. So here is the whole thing, made in advance: a screen-free Christmas kit you can put together tonight from things you already have, built around the free printables and books on this site. If you came here looking for a screen free Christmas activities printable, start with the four free sheets below — then build the box around them." },
       { h: "Why a kit, and not a rule" },
       { p: "A rule — “no screens this week” — fails the same way every screen rule fails: it takes something away and puts nothing in its place. A kit does the opposite. It is a box, a basket or a shelf that is simply there, full of things that are easier to reach than the tablet. Pinterest's own Parenting Report for 2026 says searches for “screen free activities” are up 200% on last year, and “educational activities for kids” up 280% — parents are not looking for guilt, they are looking for the box. The American Academy of Pediatrics recommends no more than one hour of high-quality screen time a day for children aged 2 to 5, and the evidence is clearest on one point: swapping even 15 minutes of evening screen time for interactive reading improves sleep and attention. The kit is that swap, made physical." },
+      { h: "The 4 free printables in the kit" },
+      { p: "These four free screen free Christmas activities printables are the heart of the kit — print them tonight and the box is already half full. A word search for quiet focus, a maze for problem-solving, a letter to Santa for writing practice, and a gingerbread CVC starter for early readers. Each one takes about ten minutes, and each one works on its own if the rest of the week falls apart." },
+      { downloads: [
+        { title: "1. Christmas Word Search", desc: "Find 8 hidden Christmas words — Santa, star, tree, gift, bell, snow, elf and toy. Ages 4–7.", href: "/printables/christmas-word-search" },
+        { title: "2. Bear's Christmas Maze", desc: "Help Bear find the presents at the end of the maze. One path, plenty of wrong turns to giggle at. Ages 4–7.", href: "/printables/bear-christmas-maze" },
+        { title: "3. Letter to Santa", desc: "A proper letter template — name, age, what you have been good at, what you would love — plus a box to draw Santa a picture. Ages 4–7.", href: "/printables/letter-to-santa" },
+        { title: "4. Gingerbread CVC Starter", desc: "Finish six gingerbread words by filling in the missing letter: cat, dog, pig, hen, gum, jam. Ages 4–6.", href: "/printables/gingerbread-cvc-starter" },
+      ] },
       { h: "The 7 things in the kit" },
       { list: [
         "One picture book a day — the Christmas Book Advent. One book each morning from 1 to 24 December, read aloud together. The list is on our Advent page, and it starts with the books children actually ask for again.",
@@ -359,7 +368,39 @@ export const STORIES: StoryPost[] = [
       { h: "The plan for the week" },
       { p: "You do not need a timetable, you need two anchors. Anchor one: a book every morning, before screens are even mentioned — the child who has already read a book does not feel deprived when the tablet stays off. Anchor two: one making activity every afternoon, at the hour the energy dips (usually 2pm, usually the hour of the meltdown). Everything else is free play with the box. If a day falls apart, the bar is one page, read properly — a favourite reread counts, and the fifth reading of the same book is the one that teaches the most." },
       { tip: "Build the box tonight, not on the first morning of the holidays. A kit that exists beats a plan that does not — and a child who helped fill the box will be the first to open it." },
-      { p: "Everything in the kit is free on this site: the Advent book list, the printable worksheets, the reading trackers, the question prompts and the screen-time calculator that shows the guidance for your child's age. No sign-up, no email, no child data — just print, put it in the box, and let Christmas be the week reading won." },
+      { p: "Everything in the kit is free on this site: the Advent book list, the printable worksheets — including the four Christmas kit sheets above — the reading trackers, the question prompts and the screen-time calculator that shows the guidance for your child's age. No sign-up, no email, no child data — just print, put it in the box, and let Christmas be the week reading won." },
+    ],
+  },
+  {
+    slug: "christmas-phonics-worksheets",
+    title: "Free Christmas phonics worksheets: 6 festive sheets for ages 4–7",
+    dek: "Six free Christmas phonics worksheets — CVC word match, beginning sounds, the CH-says-K hunt, rhyming stockings, trace-and-write and gingerbread CVC words. Print them tonight, no sign-up, no email.",
+    date: "18 Nov",
+    datePublished: "2026-11-18",
+    read: "6 min",
+    tag: "Christmas",
+    body: [
+      { p: "December is the month phonics practice either happens or it does not. The term is ending, the house is busy, and a plain worksheet gets ignored — but a Christmas worksheet gets finished, because the words on it are the ones children actually want to read: Santa, sleigh, star, stocking. These six free Christmas phonics worksheets use that excitement properly. Each one practises a real phonics skill — blending, first sounds, the CH-says-K rule, rhyming and letter formation — on words your child will meet in books, songs and cards all month. Ages 4 to 7, ten minutes a day, print free, no sign-up and no child data." },
+      { h: "The 6 free Christmas phonics worksheets" },
+      { downloads: [
+        { title: "1. Christmas CVC Word Match", desc: "Sound out elf, log, hat, red, box and hot, then draw a line to the matching Christmas picture. Ages 4–6.", href: "/printables/christmas-cvc-word-match" },
+        { title: "2. Christmas Beginning Sounds", desc: "Say the picture — star, tree, stocking, gift, bell, snowman — and circle the letter it starts with. Ages 4–6.", href: "/printables/christmas-beginning-sounds" },
+        { title: "3. CH Says K Christmas Hunt", desc: "Circle the 4 words where CH says /k/ — Christmas, choir, chorus, character — and write them out. Ages 5–7.", href: "/printables/christmas-ch-says-k-hunt" },
+        { title: "4. Rhyming Stockings", desc: "Match each word to its rhyme: star/car, tree/free, bell/shell, snow/go, light/night, gift/lift. Ages 5–7.", href: "/printables/christmas-rhyming-stockings" },
+        { title: "5. Christmas Trace and Write", desc: "Trace Santa, sleigh, reindeer, stocking, present and Christmas, then write each word on the line. Ages 4–7.", href: "/printables/christmas-trace-and-write" },
+        { title: "6. Gingerbread CVC Words", desc: "Read 12 festive CVC words — cat, dog, pig, hen, gum, jam, map, bed, fox, sun, cup, bat — tapping each sound box as you go. Ages 4–6.", href: "/printables/gingerbread-cvc-words" },
+      ] },
+      { h: "Why Christmas words teach phonics faster" },
+      { p: "Phonics works when the child cares about the word, and Christmas is the one season where they already do. A child who will not sound out 'cat' on a Tuesday will sound out 'Santa' in December without being asked, because the word means something to them — and that is the whole trick. The sounds are the same ones the classroom teaches (CVC blending, first sounds, digraphs, rhyming); only the wrapping is festive. And because the words repeat across books, songs and the Advent calendar, the same six words get practised five different ways in a week, which is how spelling actually sticks." },
+      { h: "How to use them: 10 minutes a day" },
+      { list: [
+        "One sheet a day, Monday to Friday. A sheet a day beats five sheets on Sunday — little and often is how phonics is learned.",
+        "Say it before you write it. Every activity starts with saying the word out loud, slowly. The mouth teaches the hand.",
+        "Start with the CVC word match if your child is 4 or 5, and with the CH-says-K hunt if they are 6 or 7 and ready for a rule.",
+        "Keep it to ten minutes. A finished sheet and a happy child beats a perfect sheet and a fight — stop while it is still fun.",
+      ] },
+      { tip: "If you only do one thing: print the CVC word match tonight and do it together at the kitchen table. One sheet, done properly, is the whole habit starting." },
+      { p: "All six sheets are free to print as many times as you like, and each one has its own page in the free printables library with a parent guide and an answer key. When your child can read all twelve gingerbread words without stopping, they are ready for blends — our free blends worksheets practise BL, CL and FL, the next step after CVC. Pair them with the Christmas Book Advent — one book a day from 1 to 24 December — and the screen-free Christmas kit, and December becomes the month reading won." },
     ],
   },
 ];
