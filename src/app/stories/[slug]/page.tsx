@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Nav, Footer } from "@/components/ui";
 import { STORIES, type StoryBlock } from "@/lib/content";
-import { ArrowLeft, ArrowRight, Check, Clock, Lightbulb } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Clock, Download, Lightbulb } from "lucide-react";
 
 export function generateStaticParams() {
   return STORIES.map((s) => ({ slug: s.slug }));
@@ -87,6 +87,34 @@ function StoryBody({ blocks }: { blocks: StoryBlock[] }) {
               <p className="font-display text-[16px] font-bold leading-snug text-ink">
                 {block.tip}
               </p>
+            </div>
+          );
+        }
+        if ("downloads" in block) {
+          return (
+            <div key={i} className="space-y-3">
+              {block.downloads.map((d, j) => (
+                <div
+                  key={j}
+                  className="chunky flex flex-col sm:flex-row sm:items-center gap-3 rounded-2xl border-2 border-ink bg-paper p-4"
+                >
+                  <div className="flex-1">
+                    <h3 className="font-display text-[17px] font-extrabold leading-snug text-ink">
+                      {d.title}
+                    </h3>
+                    <p className="mt-1 text-[14px] leading-relaxed text-ink/75">
+                      {d.desc}
+                    </p>
+                  </div>
+                  <Link
+                    href={d.href}
+                    className="btn bg-orange text-cream shrink-0"
+                  >
+                    <Download size={16} />
+                    Get the free sheet
+                  </Link>
+                </div>
+              ))}
             </div>
           );
         }
