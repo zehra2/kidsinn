@@ -35,7 +35,7 @@ export default function PrintablesPage() {
     );
   };
 
-  const categories = ["All", "Phonics & CVC", "Reading Trackers", "Coloring & Bookmarks", "Classroom Packs"];
+  const categories = ["All", "Phonics & CVC", "Games & Activities", "Reading Trackers", "Coloring & Bookmarks", "Classroom Packs"];
 
   const filteredPrintables =
     selectedCategory === "All"
