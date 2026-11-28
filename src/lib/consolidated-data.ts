@@ -802,6 +802,28 @@ export const PRINTABLES: PrintableItem[] = [
     classroomTips: "Follow with a class brainstorm: how many more -CK words can they find (sick, luck, clock, truck, brick, snack)?",
     materialsNeeded: ["Printable sheet", "Pencil"],
     targetWords: ["back", "neck", "sock", "rock", "duck", "kick", "lock", "pack"]
+  },
+  {
+    id: "decodable-cvc-mini-books",
+    title: "Free Decodable CVC Books — 3 Foldable Mini-Books to Print",
+    category: "Phonics & CVC",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free decodable CVC books printable: three foldable mini-books — A Cap for Max (short a), Pip the Pig (short i) and Tom the Dog on a Log (short o). Every word is sound-out-able from sounds your child already knows, so they read the whole book alone instead of guessing. Print free, no sign-up.",
+    color: "bg-[#2e7d32]",
+    downloadUrl: "/downloads/printables/decodable-cvc-mini-books.svg",
+    printableSvgPath: "/downloads/printables/decodable-cvc-mini-books.svg",
+    features: ["3 mini-books, one per vowel (a, i, o)", "Every word verified decodable — no guessing from pictures", "Cut-and-fold lines printed on the sheet", "Sound-out word list for grown-ups included"],
+    pedagogyReason: "A decodable book only uses sounds the child has already been taught, so the child reads it by sounding out instead of guessing from the pictures — and guessing is the habit that stalls early readers. Three five-line books, one vowel each, is the smallest possible first-book win: a child who finishes one asks for the next.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Print and Cut", desc: "Print the sheet and cut along the dashed lines to make three little books. Let your child hold one — a book they can hold is a book they want to read." },
+      { step: "Step 2", title: "Sound Out the Words First", desc: "Before reading, sound out the words at the bottom of the book together: cap — c-a-p, Max — M-a-x. If your child can say the words, they can read the book." },
+      { step: "Step 3", title: "Read It Together, Then Alone", desc: "Read the first line together, then let your child read the next one alone. Slide-blend if they get stuck — m… ma… mat — instead of telling them the word." },
+      { step: "Step 4", title: "Reread and Celebrate", desc: "Tick the 'I read it all by myself!' box and read the book again tomorrow. The second reading is faster, and that speed is fluency growing." }
+    ],
+    classroomTips: "Start with A Cap for Max (short a is taught first), then Pip, then Tom. Use as a Friday check: a child who reads all three without stopping is ready for blends.",
+    materialsNeeded: ["Printable sheet", "Scissors", "Pencil or crayon"],
+    targetWords: ["cap", "max", "mat", "tap", "sat", "cat", "pip", "pig", "dig", "sip", "tom", "dog", "log", "hop"]
   }
 ];
 
