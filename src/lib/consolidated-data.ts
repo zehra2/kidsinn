@@ -650,6 +650,50 @@ export const PRINTABLES: PrintableItem[] = [
     targetWords: ["Santa", "star", "tree", "gift", "bell", "snow", "elf", "toy"]
   },
   {
+    id: "christmas-i-spy",
+    title: "Christmas I Spy",
+    category: "Games & Activities",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free Christmas games printable: count the stars, trees, bells and gifts hiding in the Christmas I Spy field. Print free, no sign-up.",
+    color: "bg-[#196ecc]",
+    downloadUrl: "/downloads/printables/christmas-i-spy.svg",
+    printableSvgPath: "/downloads/printables/christmas-i-spy.svg",
+    features: ["32 Christmas pictures to search", "Count stars, trees, bells and gifts", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Counting a scattered field forces slow visual scanning and one-to-one counting — the same attention control children need to track words across a line of text.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Scan Slowly", desc: "Point at one picture at a time and count out loud. Rushing is how pictures get missed twice." },
+      { step: "Step 2", title: "Count One Kind", desc: "Count all the stars first, then all the trees. One kind at a time keeps the count honest." },
+      { step: "Step 3", title: "Write the Number", desc: "Write the total in the box. A wrong count is fine — count again together and find the one that was missed." },
+      { step: "Step 4", title: "Race the Field", desc: "Once the four counts are done, race to find the reindeer, the sleigh and the cocoa — one of each is hiding." }
+    ],
+    classroomTips: "Laminate and reuse with dry-erase markers, or split the class into four teams, one counting team per picture.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["star", "tree", "bell", "gift"]
+  },
+  {
+    id: "christmas-sequence-strips",
+    title: "The Snowman's Day — Sequence Strips",
+    category: "Games & Activities",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free Christmas games printable: cut out the four strips and put the Snowman's day in order — built, woke, flew, melted. Print free, no sign-up.",
+    color: "bg-[#2d8a4e]",
+    downloadUrl: "/downloads/printables/christmas-sequence-strips.svg",
+    printableSvgPath: "/downloads/printables/christmas-sequence-strips.svg",
+    features: ["4 cut-out strips to order", "Retells The Snowman in sequence", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Putting events in order is sequencing — the comprehension skill behind every retell. A child who can order a story can summarise it, and summarising is what reading tests actually measure.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Cut the Strips", desc: "Cut along the dashed lines. Scissors are a grown-up's job for little hands." },
+      { step: "Step 2", title: "Tell the Story", desc: "Ask your child to tell the Snowman's day in their own words before touching the strips — the story comes first." },
+      { step: "Step 3", title: "Order Them", desc: "Lay the strips out in story order: built, woke, flew, melted. Ask 'what happened next?' after each one." },
+      { step: "Step 4", title: "Number Them", desc: "Write 1, 2, 3, 4 in the circles. Then retell the whole day using the numbers as prompts." }
+    ],
+    classroomTips: "Use after reading The Snowman together — the strips double as a comprehension check for the whole class.",
+    materialsNeeded: ["Printable sheet", "Scissors", "Pencil or crayon"],
+    targetWords: ["built", "woke", "flew", "melted"]
+  },
+  {
     id: "bear-christmas-maze",
     title: "Bear's Christmas Maze",
     category: "Games & Activities",
