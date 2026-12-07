@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Nav, Footer } from "@/components/ui";
 import { ADVENT_BOOKS } from "@/lib/content";
-import { ArrowLeft, BookOpen, Calendar, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, Calendar, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "The Christmas Book Advent — One Book a Day, 1–24 December",
+  title: "The Christmas Book Advent Calendar — One Book a Day, 1–24 December",
   description:
-    "The Christmas Book Advent: 24 books, one a day from 1–24 December — The Grinch, The Polar Express, Stick Man, Bear Stays Up for Christmas and more. Each day gets a reel, a game and a free worksheet on @best.kidsbooks.",
+    "The Christmas Book Advent Calendar: 24 books, one a day from 1–24 December — The Grinch, The Polar Express, Stick Man, Bear Stays Up for Christmas and more. Each day gets a reel, a game and a free worksheet on @best.kidsbooks.",
   keywords: [
+    "christmas book advent calendar",
     "christmas book advent",
     "christmas books for kids",
     "book advent calendar",
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://bestkidbooks.online/stories/christmas-book-advent",
     siteName: "BEST KidSbooks Shop",
-    title: "The Christmas Book Advent — One Book a Day, 1–24 December",
+    title: "The Christmas Book Advent Calendar — One Book a Day, 1–24 December",
     description:
       "24 books, one a day from 1–24 December. Each day gets a reel, a game and a free worksheet on @best.kidsbooks.",
     publishedTime: "2026-11-15",
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Christmas Book Advent — One Book a Day, 1–24 December",
+    title: "The Christmas Book Advent Calendar — One Book a Day, 1–24 December",
     description:
       "24 books, one a day from 1–24 December. Each day gets a reel, a game and a free worksheet on @best.kidsbooks.",
     images: ["/images/logo.png"],
@@ -56,7 +57,7 @@ export default function ChristmasBookAdventPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Article",
-            headline: "The Christmas Book Advent — One Book a Day, 1–24 December",
+            headline: "The Christmas Book Advent Calendar — One Book a Day, 1–24 December",
             description:
               "24 Christmas books, one a day from 1–24 December, each with a reel, a game and a free worksheet on @best.kidsbooks.",
             datePublished: "2026-11-15",
@@ -99,13 +100,13 @@ export default function ChristmasBookAdventPage() {
             <h1 className="text-[clamp(2.4rem,6vw,4.6rem)] leading-[1.02] text-cream">
               The Christmas
               <br />
-              <span className="text-honey">Book Advent.</span>
+              <span className="text-honey">Book Advent Calendar.</span>
             </h1>
             <p className="mt-4 text-[18px] leading-relaxed text-cream/85">
-              One book a day, from 1 December to Christmas Eve. No chocolate,
-              no plastic toys — just a story, a game and a free worksheet every
-              day, and a bedtime routine your children will actually ask for.
-              Follow{" "}
+              One book a day, from 1 December to Christmas Eve. This Christmas
+              book advent calendar has no chocolate and no plastic toys — just
+              a story, a game and a free worksheet every day, and a bedtime
+              routine your children will actually ask for. Follow{" "}
               <a
                 href="https://www.instagram.com/best.kidsbooks/"
                 target="_blank"
@@ -166,8 +167,9 @@ export default function ChristmasBookAdventPage() {
             The 24 days
           </h2>
           <p className="mt-2 max-w-[640px] text-[16px] leading-relaxed text-ink/75">
-            The full list, in order. Bookmark this page — each day links to
-            that day's reel and worksheet on Instagram once it goes live.
+            The full list, in order. Days 1–7 link to their full post — the
+            read-aloud note, the question to ask and the free worksheet. The
+            rest follow one a day until Christmas Eve. Bookmark this page.
           </p>
 
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -190,6 +192,15 @@ export default function ChristmasBookAdventPage() {
                 <p className="mt-2 text-[14px] text-ink/75 leading-relaxed">
                   {book.hook}
                 </p>
+                {book.slug ? (
+                  <Link
+                    href={`/stories/${book.slug}`}
+                    className="mt-4 inline-flex items-center gap-1.5 font-display text-[14px] font-bold text-orange"
+                  >
+                    Read Day {book.day}
+                    <ArrowRight size={14} />
+                  </Link>
+                ) : null}
               </article>
             ))}
           </div>
