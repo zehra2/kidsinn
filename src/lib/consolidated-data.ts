@@ -868,6 +868,28 @@ export const PRINTABLES: PrintableItem[] = [
     classroomTips: "Start with A Cap for Max (short a is taught first), then Pip, then Tom. Use as a Friday check: a child who reads all three without stopping is ready for blends.",
     materialsNeeded: ["Printable sheet", "Scissors", "Pencil or crayon"],
     targetWords: ["cap", "max", "mat", "tap", "sat", "cat", "pip", "pig", "dig", "sip", "tom", "dog", "log", "hop"]
+  },
+  {
+    id: "cvc-blending-challenge",
+    title: "The 7-Day CVC Blending Challenge",
+    category: "Phonics & CVC",
+    age: "Ages 4–6",
+    pages: 1,
+    description: "Free CVC blending worksheets: a 7-day CVC blending challenge — one short vowel a day, three words a day, and a finale certificate when your child reads six words without stopping. Print free, no sign-up.",
+    color: "bg-[#bc3509]",
+    downloadUrl: "/downloads/printables/cvc-blending-challenge.svg",
+    printableSvgPath: "/downloads/printables/cvc-blending-challenge.svg",
+    features: ["7 days of CVC blending — 3 words a day", "Sound boxes under every word for stretch-blending", "Finale certificate to colour in", "Answer key for grown-ups included"],
+    pedagogyReason: "Blending — stretching sounds together into a word — is the single skill that turns letter knowledge into reading. Three words a day, one vowel at a time, keeps the load small enough to succeed.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Say Each Sound", desc: "Point at the first word and say each sound slowly together: s… a… t. The dots under the letters show where to stop." },
+      { step: "Step 2", title: "Stretch Them Together", desc: "Blend the sounds into the word: s… sa… sat. If they get stuck, stretch it slower — never just tell them the word." },
+      { step: "Step 3", title: "Read It Fast", desc: "Once the word is blended, read it fast, like a real word. Then read all three of the day's words again, faster." },
+      { step: "Step 4", title: "Colour the Star", desc: "Colour in the day's star when the three words are read. On Day 7, read the six finale words without stopping, then colour the big star and write their name." }
+    ],
+    classroomTips: "Run it as a week-long class challenge: one day per morning, finale on Friday with certificates. A child who reads all six finale words without stopping is ready for blends.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["sat", "cat", "hat", "pig", "dig", "big", "dog", "log", "hop", "hen", "pen", "ten", "sun", "cup", "bus", "map", "lid", "fox", "bed", "mug", "tap"]
   }
 ];
 
