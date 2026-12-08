@@ -4,6 +4,13 @@ const nextConfig: NextConfig = {
   output: "standalone",
   async redirects() {
     return [
+      // "Free Downloads" menu link -> the printables hub (one canonical URL;
+      // the short link is what goes in every "download for free" caption)
+      {
+        source: "/free-downloads",
+        destination: "/printables",
+        permanent: true,
+      },
       // www -> non-www (canonical host is bestkidbooks.online)
       {
         source: "/:path*",
