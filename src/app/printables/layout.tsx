@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Free Printable Phonics Worksheets for Kids — Sound Mats, CVC & Digraphs",
+  title: "Free Downloads — Free Printable Phonics Worksheets for Kids",
   description:
     "Free phonics worksheets for kids: Elkonin sound-box mats, CVC blending sheets, silent-e magic wands and digraph hunts. Free printable worksheets for kids that help them learn to read — no sign-up, no email, no child data.",
   keywords: [
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://bestkidbooks.online/printables",
     siteName: "BEST KidSbooks Shop",
-    title: "Free Printable Phonics Worksheets for Kids",
+    title: "Free Downloads — Free Printable Phonics Worksheets for Kids",
     description:
-      "Free phonics worksheets for kids — sound-box mats, CVC blending, silent-e wands and digraph hunts. Print tonight, play tonight.",
+      "Free downloads — free phonics worksheets for kids: sound-box mats, CVC blending, silent-e wands and digraph hunts. Print tonight, play tonight.",
     images: [
       {
         url: "/images/logo.png",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Printable Phonics Worksheets for Kids",
+    title: "Free Downloads — Free Printable Phonics Worksheets for Kids",
     description:
       "Free phonics worksheets for kids that help them learn to read — sound mats, CVC blending and digraph hunts. No sign-up.",
     images: ["/images/logo.png"],
