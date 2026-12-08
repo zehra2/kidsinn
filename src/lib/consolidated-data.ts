@@ -890,6 +890,28 @@ export const PRINTABLES: PrintableItem[] = [
     classroomTips: "Run it as a week-long class challenge: one day per morning, finale on Friday with certificates. A child who reads all six finale words without stopping is ready for blends.",
     materialsNeeded: ["Printable sheet", "Pencil or crayon"],
     targetWords: ["sat", "cat", "hat", "pig", "dig", "big", "dog", "log", "hop", "hen", "pen", "ten", "sun", "cup", "bus", "map", "lid", "fox", "bed", "mug", "tap"]
+  },
+  {
+    id: "christmas-helping-sort",
+    title: "Christmas Helping Sort",
+    category: "Games & Activities",
+    age: "Ages 3–5",
+    pages: 1,
+    description: "Free Christmas sorting game: cut out eight Christmas jobs and sort them into helps at Christmas or makes a mess — set the table, wrap a gift, hang the stockings, stir the cocoa. Olivia Helps with Christmas activity, free to print, no sign-up.",
+    color: "bg-[#2d8a4e]",
+    downloadUrl: "/downloads/printables/christmas-helping-sort.svg",
+    printableSvgPath: "/downloads/printables/christmas-helping-sort.svg",
+    features: ["8 Christmas jobs to cut out and sort", "Help vs mess — early sorting and reasoning", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Sorting into two groups is one of the earliest maths skills: the child has to hold a rule in mind and test each item against it. Doing it with Christmas jobs they know makes the rule stick.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Cut Out the Cards", desc: "Cut along the solid lines to free the eight job cards. Keep the two columns on the sheet — that is the sorting board." },
+      { step: "Step 2", title: "Read Each Job Together", desc: "Read each card out loud: 'set the table', 'spill the glitter'. Ask your child what happens after each job." },
+      { step: "Step 3", title: "Sort Them", desc: "Stick or place each card under HELPS AT CHRISTMAS or MAKES A MESS. There is no trick — four in each column." },
+      { step: "Step 4", title: "Talk About Olivia", desc: "Olivia helps the messy way and the family loves her for it. Ask your child how they help at Christmas — mess included." }
+    ],
+    classroomTips: "Use as a circle-time game: hold up one card at a time and let the class vote helps or mess before it goes on the board.",
+    materialsNeeded: ["Printable sheet", "Scissors", "Glue stick or tape", "Pencil or crayon"],
+    targetWords: ["table", "gift", "stockings", "cocoa", "glitter", "baubles", "snow", "tree"]
   }
 ];
 
