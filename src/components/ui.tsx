@@ -170,6 +170,15 @@ export function Nav() {
       ],
     },
     {
+      label: "Free Downloads",
+      href: "/free-downloads",
+      items: [
+        { title: "All Free Downloads", desc: "Every free worksheet & activity", href: "/free-downloads", icon: Download },
+        { title: "7-Day Family Reading Kit", desc: "Custom SVG/PDF instant generator", href: "/printables#kit", icon: Printer },
+        { title: "Christmas Printables", desc: "Festive phonics, mazes & games", href: "/printables", icon: Sparkles },
+      ],
+    },
+    {
       label: "30-Day Plan",
       href: "/plans",
       items: [
