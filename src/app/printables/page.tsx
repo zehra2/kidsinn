@@ -73,9 +73,9 @@ export default function PrintablesPage() {
 
           <div className="mt-5 max-w-[800px]">
             <h1 className="text-[clamp(2.5rem,6.5vw,4.8rem)] leading-[1.02]">
-              Free printable phonics
+              Free Downloads
               <br />
-              <span className="text-orange">worksheets for kids.</span>
+              <span className="text-orange">free phonics worksheets for kids.</span>
             </h1>
             <p className="mt-4 text-[18px] leading-relaxed text-ink/80">
               Free printable worksheets for kids that help them learn to read — sound-box mats, phonics detective hunts, coloring bookmarks, and gentle reading habit trackers. Designed to help children close the screen and connect over paper, offline &amp; hands-on.
@@ -249,7 +249,7 @@ export default function PrintablesPage() {
           <SectionHead
             kicker="Free Library"
             title="All free printable phonics worksheets & activities"
-            sub="Select any category to view worksheets. Every item is tested with real children and classroom teachers for maximum joy and clarity."
+            sub="Every item is free to download — no sign-up, no email. Select any category to view worksheets, each tested with real children and classroom teachers for maximum joy and clarity."
           />
 
           {/* Category Tabs */}
@@ -276,8 +276,13 @@ export default function PrintablesPage() {
                 className="chunky flex flex-col rounded-3xl bg-paper p-6 transition-transform hover:-translate-y-1"
               >
                 <div className="flex items-center justify-between">
-                  <span className={`mono-label rounded-full border-2 border-ink px-2.5 py-0.5 text-[10px] font-extrabold ${item.color}`}>
-                    {item.category}
+                  <span className="flex items-center gap-1.5">
+                    <span className={`mono-label rounded-full border-2 border-ink px-2.5 py-0.5 text-[10px] font-extrabold ${item.color}`}>
+                      {item.category}
+                    </span>
+                    <span className="mono-label rounded-full border-2 border-ink bg-mint px-2.5 py-0.5 text-[10px] font-extrabold">
+                      FREE
+                    </span>
                   </span>
                   <span className="mono-label text-[11px] font-bold text-ink/60">
                     {item.age} · {item.pages} pg{item.pages > 1 ? "s" : ""}
@@ -317,7 +322,7 @@ export default function PrintablesPage() {
                     className="btn chunky-sm flex-1 justify-center bg-orange text-cream py-2.5 text-[14px] hover:bg-honey hover:text-ink"
                   >
                     <Download size={15} />
-                    Download
+                    Free Download
                   </a>
                 </div>
               </article>
