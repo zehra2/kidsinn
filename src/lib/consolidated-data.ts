@@ -912,6 +912,50 @@ export const PRINTABLES: PrintableItem[] = [
     classroomTips: "Use as a circle-time game: hold up one card at a time and let the class vote helps or mess before it goes on the board.",
     materialsNeeded: ["Printable sheet", "Scissors", "Glue stick or tape", "Pencil or crayon"],
     targetWords: ["table", "gift", "stockings", "cocoa", "glitter", "baubles", "snow", "tree"]
+  },
+  {
+    id: "christmas-counting-1-12",
+    title: "Christmas Counting 1–12",
+    category: "Games & Activities",
+    age: "Ages 3–5",
+    pages: 1,
+    description: "Free Christmas counting worksheet: The Twelve Days of Christmas as a counting game — circle the number that matches each day's gift, from one partridge to twelve drummers. Free to print, no sign-up.",
+    color: "bg-[#bc3509]",
+    downloadUrl: "/downloads/printables/christmas-counting-1-12.svg",
+    printableSvgPath: "/downloads/printables/christmas-counting-1-12.svg",
+    features: ["All twelve days of the song, as a number-matching game", "Number words matched to numerals — one to twelve", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Matching a number word to its numeral is the step between counting and reading numbers. Doing it inside a song the child already knows means the numbers arrive attached to a tune, which is how they stick.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Sing the Song First", desc: "Sing The Twelve Days of Christmas together, counting on fingers as the list grows. Getting day eight wrong is the game, not a failure." },
+      { step: "Step 2", title: "Say the Number Word", desc: "For each day, read the gift out loud: 'five gold rings'. Say the number word first — five — then look for its numeral." },
+      { step: "Step 3", title: "Circle the Numeral", desc: "Circle the number that matches. Three choices each time, so the child has to choose, not copy." },
+      { step: "Step 4", title: "Draw Days 1 to 5", desc: "On the back of the sheet, draw the first five days: a partridge, two turtle doves, three French hens, four calling birds, five gold rings." }
+    ],
+    classroomTips: "Use as a morning counting circle: sing one verse, then let the class vote on the number before anyone circles it.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
+  },
+  {
+    id: "phonics-screening-check-practice",
+    title: "Phonics Screening Check Practice",
+    category: "Phonics & CVC",
+    age: "Ages 5–6",
+    pages: 1,
+    description: "Free phonics screening check practice for Year 1: 40 words just like the real check in June — 20 real words and 20 alien words to sound out — with tick boxes and an answer key for grown-ups. Free to print, no sign-up.",
+    color: "bg-[#196ecc]",
+    downloadUrl: "/downloads/printables/phonics-screening-check-practice.svg",
+    printableSvgPath: "/downloads/printables/phonics-screening-check-practice.svg",
+    features: ["40 words — the same shape as the real Year 1 check", "20 real words and 20 decodable alien words", "Tick boxes for a one-to-one read-through", "Answer key for grown-ups included"],
+    pedagogyReason: "The screening check tests sounding out, not memory — and the alien words are the half that proves it. Practising the exact 40-word format at home means the June check holds no surprises, and a child who sounds out a made-up word has shown they can read any word.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Read One by One", desc: "Sit one to one, like the real check. Your child reads each word out loud; tick the box when it is read. Five minutes a day is plenty." },
+      { step: "Step 2", title: "Sound It Out", desc: "If your child stalls, go back to the sounds — s… sh… ship — and let them blend it themselves. Never just tell them the word." },
+      { step: "Step 3", title: "Play the Alien Words", desc: "The alien words are from another planet and have no meaning — the only job is to read the sounds. Never teach an alien word as if it were real." },
+      { step: "Step 4", title: "Praise the Sounding Out", desc: "A slow word read by sounding out is a pass; a fast word guessed from the first letter is not. Praise the effort, not the speed." }
+    ],
+    classroomTips: "Use as a Year 1 mock check in the spring term: one child at a time, 40 words, tick boxes. A child scoring under 32 needs extra blending practice before June.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["cat", "ship", "chin", "rain", "goat", "moon", "book", "fish", "king", "duck", "vap", "blim", "splog", "zot", "queep", "thag", "snorp", "drep"]
   }
 ];
 
