@@ -956,8 +956,119 @@ export const PRINTABLES: PrintableItem[] = [
     classroomTips: "Use as a Year 1 mock check in the spring term: one child at a time, 40 words, tick boxes. A child scoring under 32 needs extra blending practice before June.",
     materialsNeeded: ["Printable sheet", "Pencil or crayon"],
     targetWords: ["cat", "ship", "chin", "rain", "goat", "moon", "book", "fish", "king", "duck", "vap", "blim", "splog", "zot", "queep", "thag", "snorp", "drep"]
+  },
+  {
+    id: "santas-beginning-sounds",
+    title: "Santa's Beginning Sounds",
+    category: "Phonics & CVC",
+    age: "Ages 3–5",
+    pages: 1,
+    description: "Free Christmas beginning sounds worksheet: S is for Santa, snow, stocking and sleigh — say twelve Christmas words out loud and circle the six that start with the S sound. Father Christmas activity, free to print, no sign-up.",
+    color: "bg-[#bc3509]",
+    downloadUrl: "/downloads/printables/santas-beginning-sounds.svg",
+    printableSvgPath: "/downloads/printables/santas-beginning-sounds.svg",
+    features: ["12 Christmas word cards — six start with the S sound", "Beginning-sound listening, the first phonics skill", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Hearing the first sound in a word is where phonics starts: a child who can hear that Santa and snow both begin with sss is ready to match sounds to letters. Sorting S words from non-S words makes the child listen, not guess.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Read Father Christmas First", desc: "Read the book together, grumble voice included. Then ask: what does Santa do on Boxing Day?" },
+      { step: "Step 2", title: "Stretch the First Sound", desc: "Say each word slowly and stretch the first sound: sss-anta, sss-now, rrr-eindeer. Let your child say it back." },
+      { step: "Step 3", title: "Circle the S Words", desc: "Circle every card that starts with the S sound. There are six to find — Santa is the first one." },
+      { step: "Step 4", title: "Hunt for More", desc: "Look around the room for more S words: sock, spoon, sofa. Beginning sounds are everywhere once a child starts listening for them." }
+    ],
+    classroomTips: "Use as a listening game: read one card at a time and let the class put thumbs up for S words, thumbs down for the rest, before anyone circles.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["Santa", "snow", "stocking", "sleigh", "star", "sack"]
+  },
+  {
+    id: "midnight-m-word-hunt",
+    title: "Midnight M Word Hunt",
+    category: "Phonics & CVC",
+    age: "Ages 3–5",
+    pages: 1,
+    description: "Free Christmas beginning sounds worksheet: M is for mouse, magic, midnight and music — say twelve Nutcracker words out loud and circle the six that start with the M sound. The Nutcracker activity, free to print, no sign-up.",
+    color: "bg-[#223354]",
+    downloadUrl: "/downloads/printables/midnight-m-word-hunt.svg",
+    printableSvgPath: "/downloads/printables/midnight-m-word-hunt.svg",
+    features: ["12 Nutcracker word cards — six start with the M sound", "Beginning-sound listening, the first phonics skill", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Hearing the first sound in a word is where phonics starts: a child who can hear that mouse and magic both begin with mmm is ready to match sounds to letters. Sorting M words from non-M words makes the child listen, not guess.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Read The Nutcracker First", desc: "Read the book together, music on quietly if you can. Then ask: if your favourite toy came alive at midnight, what would it do?" },
+      { step: "Step 2", title: "Stretch the First Sound", desc: "Say each word slowly and stretch the first sound: mmm-ouse, mmm-agic, ttt-oy. Let your child say it back." },
+      { step: "Step 3", title: "Circle the M Words", desc: "Circle every card that starts with the M sound. There are six to find — mouse is the first one." },
+      { step: "Step 4", title: "Hunt for More", desc: "Look around the room for more M words: mug, mat, mirror. Beginning sounds are everywhere once a child starts listening for them." }
+    ],
+    classroomTips: "Use as a listening game: read one card at a time and let the class put thumbs up for M words, thumbs down for the rest, before anyone circles.",
+    materialsNeeded: ["Printable sheet", "Pencil or crayon"],
+    targetWords: ["mouse", "magic", "midnight", "music", "moon", "merry"]
+  },
+  {
+    id: "60-second-bedtime-stories",
+    title: "60-Second Bedtime Stories",
+    category: "Games & Activities",
+    age: "Ages 2–4",
+    pages: 1,
+    description: "Free short bedtime stories for toddlers: three original 60-second bedtime stories on one sheet — Bear and the Sleepy Moon, The Little Star Who Yawned, and Milo the Mouse and the Quiet House. Free to print, no sign-up.",
+    color: "bg-[#196ecc]",
+    downloadUrl: "/downloads/printables/60-second-bedtime-stories.svg",
+    printableSvgPath: "/downloads/printables/60-second-bedtime-stories.svg",
+    features: ["3 original bedtime stories — about one minute each", "Gentle goodnight rhythm, nothing scary", "Keep by the bed for tired nights", "Standard Letter / A4 format"],
+    pedagogyReason: "Short, repetitive bedtime stories build vocabulary and listening stamina without overtiring a toddler. The same goodnight ending every night turns the story into a sleep cue, and hearing the same words repeated is how toddlers learn them.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Pick One Story", desc: "One story a night is enough. Let your toddler choose — Bear, the star, or Milo the mouse." },
+      { step: "Step 2", title: "Read Slowly", desc: "Slower than feels natural. Pause at every … and let your child count, yawn or tick-tock along." },
+      { step: "Step 3", title: "Whisper the Goodnight", desc: "Every story ends with a goodnight line. Whisper it, quieter each night." },
+      { step: "Step 4", title: "Repeat All Week", desc: "Same story three nights running is perfect. By night four your toddler will say the goodnight line with you." }
+    ],
+    classroomTips: "Use at nap time: read one story to the whole room, slower each day, and let the children whisper the goodnight line together.",
+    materialsNeeded: ["Printable sheet"],
+    targetWords: ["moon", "star", "sleep", "goodnight", "quiet", "dream"]
+  },
+  {
+    id: "christmas-story-sequence",
+    title: "Christmas Story Sequence",
+    category: "Games & Activities",
+    age: "Ages 5–8",
+    pages: 1,
+    description: "Free Christmas story sequencing worksheet: retell the Christmas story in order — five mixed-up nativity sentences to number 1 to 5, then retell in your own words. The Best Christmas Pageant Ever activity, free to print, no sign-up.",
+    color: "bg-[#bc3509]",
+    downloadUrl: "/downloads/printables/christmas-story-sequence.svg",
+    printableSvgPath: "/downloads/printables/christmas-story-sequence.svg",
+    features: ["5 mixed-up sentences to number in order", "First, next, then, last — sequencing practice", "Answer key for grown-ups included", "Standard Letter / A4 format"],
+    pedagogyReason: "Sequencing is the backbone of comprehension and writing: a child who can order five events and retell them in their own words understands the story, not just the words. Retelling after numbering turns a worksheet into oral storytelling practice.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Read the Book First", desc: "Read The Best Christmas Pageant Ever together, then ask: who would you be in the pageant?" },
+      { step: "Step 2", title: "Read All Five Sentences", desc: "Read every sentence on the sheet out loud before numbering any of them." },
+      { step: "Step 3", title: "Number Them 1 to 5", desc: "Which happened first? Which came last? Talk through the clues together." },
+      { step: "Step 4", title: "Retell Without Looking", desc: "Cover the sheet and let your child retell the story in five sentences of their own, in order." }
+    ],
+    classroomTips: "Cut the five sentences into strips and let pairs order them on the table before anyone writes numbers — discussion first, answer second.",
+    materialsNeeded: ["Printable sheet", "Pencil"],
+    targetWords: ["angel", "Bethlehem", "stable", "manger", "shepherds"]
+  },
+  {
+    id: "christmas-feelings-sort",
+    title: "Christmas Feelings Sort — Past, Present, Future",
+    category: "Games & Activities",
+    age: "Ages 5–8",
+    pages: 1,
+    description: "Free Christmas feelings worksheet for A Christmas Carol: draw yourself in the past, present and future, then circle how Scrooge felt at the start and at the end. Free to print, no sign-up.",
+    color: "bg-[#196ecc]",
+    downloadUrl: "/downloads/printables/christmas-feelings-sort.svg",
+    printableSvgPath: "/downloads/printables/christmas-feelings-sort.svg",
+    features: ["Three drawing panels: past, present, future", "8 feelings words to sort — start vs end", "Story comprehension through feelings", "Standard Letter / A4 format"],
+    pedagogyReason: "Naming a character's feelings at the start and end of a story is early inference: the child has to track how and why Scrooge changed, not just what happened. Drawing their own past, present and future makes that change personal and memorable.",
+    parentGuideSteps: [
+      { step: "Step 1", title: "Read the Book First", desc: "Read a retold A Christmas Carol together — ghost scenes in a whisper, ending out loud." },
+      { step: "Step 2", title: "Draw Three Yous", desc: "Little you, today you, grown-up you. Talk about what makes each one smile." },
+      { step: "Step 3", title: "Sort Scrooge's Feelings", desc: "Red circle for how he felt at the start, green for the end. Some words may earn both." },
+      { step: "Step 4", title: "Ask the Big Question", desc: "If you could show someone their future, what would you show them?" }
+    ],
+    classroomTips: "Read the feelings words aloud first and let children mime each one — grumpy and joyful faces make the sort a game, not a test.",
+    materialsNeeded: ["Printable sheet", "Pencils or crayons", "Red and green pencils"],
+    targetWords: ["grumpy", "lonely", "sorry", "kind", "joyful", "generous"]
   }
 ];
+
 
 /* ──────────────────────── JOURNALS COLLECTION ──────────────────────── */
 export type JournalItem = {
