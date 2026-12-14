@@ -17,6 +17,7 @@ import {
   NEW_BOOK,
   POSTS,
   SEARCHES,
+  STORIES,
   SOURCES,
 } from "@/lib/content";
 import {
@@ -563,6 +564,108 @@ export default function Home() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ───────────── START HERE — NEW PAGES, ALL LINKED ───────────── */}
+      <section id="start-here" className="scroll-mt-20 bg-cream py-14 border-t-[3px] border-ink">
+        <div className="mx-auto max-w-[1240px] px-4 md:px-8">
+          <SectionHead
+            kicker="New this December · Start here"
+            title="The Christmas Book Advent, and the guides parents ask for."
+            sub="One book a day until Christmas Eve, each with a game and a free worksheet — plus the reading guides and practice sheets we published this month. Everything is free, with no sign-up."
+          />
+
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                href: "/stories/christmas-book-advent",
+                t: "The Christmas Book Advent",
+                d: "24 books, one a day from 1–24 December — The Grinch, Stick Man, Father Christmas and more.",
+              },
+              {
+                href: "/stories/advent-day-14-a-christmas-carol",
+                t: "Day 14: A Christmas Carol",
+                d: "Three ghosts, one grumpy man. Today's book, question and free feelings sort sheet.",
+              },
+              {
+                href: "/stories/how-to-teach-your-child-to-read",
+                t: "How to teach your child to read",
+                d: "The 10-minutes-a-day method: sounds, blending, then books they can actually decode.",
+              },
+              {
+                href: "/stories/phonics-screening-check-practice",
+                t: "Phonics screening check practice",
+                d: "Free Year 1 practice: 40 words just like the real check — 20 real, 20 alien.",
+              },
+              {
+                href: "/stories/cvc-blending-challenge",
+                t: "The 7-Day CVC Blending Challenge",
+                d: "One short vowel a day, three words a day, and a finale certificate. Free printable.",
+              },
+              {
+                href: "/stories/short-bedtime-stories-for-toddlers",
+                t: "60-second bedtime stories",
+                d: "Three short bedtime stories for toddlers — one minute each, free to read and print tonight.",
+              },
+              {
+                href: "/stories/free-decodable-cvc-books",
+                t: "Free decodable CVC books",
+                d: "Three mini-books made only of words your child can sound out. Print and read tonight.",
+              },
+              {
+                href: "/free-downloads",
+                t: "All free downloads",
+                d: "Every free worksheet and activity on the site, in one place. No email gate, ever.",
+              },
+            ].map((c) => (
+              <Link
+                key={c.href}
+                href={c.href}
+                className="chunky press flex flex-col rounded-[24px] p-5 bg-paper"
+              >
+                <h3 className="text-[19px] leading-tight">{c.t}</h3>
+                <p className="mt-2 text-[14.5px] leading-snug text-ink/75">
+                  {c.d}
+                </p>
+                <span className="mono-label mt-4 text-[11px] text-orange font-bold">
+                  Read it free →
+                </span>
+              </Link>
+            ))}
+          </div>
+
+          <h3 className="mt-10 font-display text-[20px] font-extrabold text-ink">
+            Every story on the site
+          </h3>
+          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+            {STORIES.map((story) => (
+              <li key={story.slug}>
+                <Link
+                  href={`/stories/${story.slug}`}
+                  className="text-[14.5px] font-bold text-ink/80 underline decoration-honey decoration-2 underline-offset-4 hover:text-orange"
+                >
+                  {story.title}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                href="/stories"
+                className="text-[14.5px] font-bold text-ink/80 underline decoration-honey decoration-2 underline-offset-4 hover:text-orange"
+              >
+                All stories &amp; reading ideas
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/printables"
+                className="text-[14.5px] font-bold text-ink/80 underline decoration-honey decoration-2 underline-offset-4 hover:text-orange"
+              >
+                Free printable worksheets library
+              </Link>
+            </li>
+          </ul>
         </div>
       </section>
 
