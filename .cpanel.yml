@@ -3,12 +3,21 @@ deployment:
   tasks:
     - export PATH=/home/zehra1/nodevenv/Kidsbooksstore/20/bin:$PATH
     - export NODE_ENV=production
-    # Repo has only pnpm-lock.yaml (no package-lock.json), so npm install
-    # resolved fresh versions on the server. Use the locked pnpm install.
-    # NOTE: pnpm must be on PATH in the cPanel Node.js virtualenv
-    # (/home/zehra1/nodevenv/Kidsbooksstore/20/bin) — if the deploy fails
-    # with "pnpm: command not found", install pnpm into that venv first.
-    - pnpm install --frozen-lockfile
-    - pnpm run build
+    - export CPANEL_BUILD=1
+    - export RAYON_NUM_THREADS=1
+    - export UV_THREADPOOL_SIZE=1
+    # node_modules is a symlink into the Node venv; Next 16's default
+    # Turbopack builder rejects it, webpack accepts it. Packages are
+    # already installed on the server (build-critical ones live in
+    # "dependencies"); if package.json dependencies ever change, run
+    # cPanel Setup Node.js App -> Run NPM Install before deploying.
+    # Build into .next-new and swap only on success: a failed build
+    # leaves the live .next untouched.
+    - rm -rf .next-new
+    - BUILD_DIST_DIR=.next-new node node_modules/next/dist/bin/next build --webpack
+    - rm -rf .next-old
+    - mv .next .next-old
+    - mv .next-new .next
+    - rm -rf .next-old
     - /bin/mkdir -p tmp
     - /bin/touch tmp/restart.txt
