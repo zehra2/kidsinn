@@ -584,9 +584,9 @@ export default function Home() {
                 d: "24 books, one a day from 1–24 December — The Grinch, Stick Man, Father Christmas and more.",
               },
               {
-                href: "/stories/advent-day-14-a-christmas-carol",
-                t: "Day 14: A Christmas Carol",
-                d: "Three ghosts, one grumpy man. Today's book, question and free feelings sort sheet.",
+                href: "/stories/advent-day-15-the-story-of-christmas",
+                t: "Day 15: The Story of Christmas",
+                d: "The first Christmas, simply told. Today's book, question and free CVC word match sheet.",
               },
               {
                 href: "/stories/how-to-teach-your-child-to-read",
