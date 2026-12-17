@@ -370,7 +370,7 @@ export function Nav() {
             </div>
           ))}
           <Link href="/about" className="px-3 py-1.5 text-[14px] font-bold text-ink/75 hover:text-ink">
-            About E-E-A-T
+            About
           </Link>
         </nav>
 
