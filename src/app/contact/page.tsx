@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Nav, Footer, SectionHead, InstagramIcon, FacebookIcon } from "@/components/ui";
 import { BookOpen, Heart, Bug, ShieldCheck, Handshake, Mail } from "lucide-react";
+import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact Us — BEST KidSbooks Shop",
@@ -107,8 +108,13 @@ export default function ContactPage() {
             <SectionHead
               kicker="Say hello"
               title="Contact Us"
-              sub="We read everything. The fastest reply comes through Instagram — everything else goes through the same inbox, just a little slower."
+              sub="We read everything. Send the form below and it lands in our inbox at hello@bestkidbooks.online — or message us on social media."
             />
+          </div>
+
+          {/* ───────────── CONTACT FORM ───────────── */}
+          <div className="mb-14 max-w-[820px]">
+            <ContactForm />
           </div>
 
           {/* ───────────── CHANNELS ───────────── */}
