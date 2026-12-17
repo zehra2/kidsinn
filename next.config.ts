@@ -2,6 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // cPanel deploy builds into .next-new and swaps it in only on success,
+  // so a failed server build can never take the live site down.
+  distDir: process.env.BUILD_DIST_DIR || ".next",
+  // The shared host has a low worker-thread/memory ceiling (EAGAIN);
+  // its deploy sets CPANEL_BUILD=1 to build with a single worker.
+  ...(process.env.CPANEL_BUILD ? { experimental: { cpus: 1 } } : {}),
   async redirects() {
     return [
       // "Free Downloads" menu link -> the printables hub (one canonical URL;
