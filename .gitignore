@@ -33,3 +33,10 @@ deploy.zip
 
 # typescript
 *.tsbuildinfo
+
+# cPanel deploy build swap + manual build zips (untracked files block cPanel deploy)
+/.next-new/
+/.next-old/
+next-build.zip
+package-lock.json
+/tmp/
