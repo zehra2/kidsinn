@@ -473,7 +473,7 @@ export default function Home() {
                       {b.price}
                     </span>
                     <a
-                      href="https://bestkidbooks.online/shop"
+                      href="/books"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="chunky-sm press rounded-full bg-honey px-4 py-2 font-display text-[15px] font-bold hover:bg-orange hover:text-cream transition-colors"
@@ -584,9 +584,9 @@ export default function Home() {
                 d: "24 books, one a day from 1–24 December — The Grinch, Stick Man, Father Christmas and more.",
               },
               {
-                href: "/stories/advent-day-15-the-story-of-christmas",
-                t: "Day 15: The Story of Christmas",
-                d: "The first Christmas, simply told. Today's book, question and free CVC word match sheet.",
+                href: "/stories/advent-day-17-snowmen-at-night",
+                t: "Day 17: Snowmen at Night",
+                d: "What do snowmen do while we sleep? The latest Advent book, question and free SN blends sheet.",
               },
               {
                 href: "/stories/how-to-teach-your-child-to-read",
