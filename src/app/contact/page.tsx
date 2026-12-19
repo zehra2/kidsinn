@@ -4,7 +4,7 @@ import { BookOpen, Heart, Bug, ShieldCheck, Handshake, Mail } from "lucide-react
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact Us — BEST KidSbooks Shop",
+  title: "Contact Us",
   description:
     "Get in touch with BEST KidSbooks Shop: worksheet ideas, book suggestions, broken links, privacy requests, partnerships and press. The fastest way to reach us is Instagram.",
   alternates: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://bestkidbooks.online/contact",
     siteName: "BEST KidSbooks Shop",
-    title: "Contact Us — BEST KidSbooks Shop",
+    title: "Contact Us",
     description:
       "Worksheet ideas, book suggestions, broken links, privacy requests and partnerships — the fastest way to reach us is Instagram.",
     images: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us — BEST KidSbooks Shop",
+    title: "Contact Us",
     description:
       "Worksheet ideas, book suggestions, broken links, privacy requests and partnerships — the fastest way to reach us is Instagram.",
     images: ["/images/logo.png"],
