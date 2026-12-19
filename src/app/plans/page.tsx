@@ -112,12 +112,12 @@ export default function PlansPage() {
                   <ArrowRight size={16} />
                 </a>
                 <a
-                  href="/downloads/plans/30-day-reading-habit-tracker.svg"
+                  href="/downloads/plans/30-day-reading-habit-tracker-v2.svg"
                   download
                   className="btn bg-paper"
                 >
                   <Download size={16} />
-                  Download the 30 Day Reading Challenge Tracker (SVG/PDF)
+                  Download the 30 Day Reading Challenge Tracker (SVG)
                 </a>
               </div>
             </div>
@@ -335,7 +335,7 @@ export default function PlansPage() {
                 className="btn bg-orange text-cream"
               >
                 <Download size={16} />
-                Download Champion Certificate (SVG/PDF)
+                Download Champion Certificate (SVG)
               </a>
               <Link
                 href="/journals"
