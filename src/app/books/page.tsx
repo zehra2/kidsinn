@@ -263,7 +263,7 @@ export default function BooksPage() {
                       </span>
                     </div>
                     <a
-                      href="https://bestkidbooks.online/shop"
+                      href="/books"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn chunky-sm bg-orange text-cream text-[13.5px] px-4 py-2 hover:bg-honey hover:text-ink"
