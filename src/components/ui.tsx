@@ -151,9 +151,9 @@ export function Nav() {
           desc: "Bedtime logs & milestones",
           icon: BookMarked,
           items: [
-            { title: "Bedtime Connection Log", desc: "5-min bedtime memory keeper", href: "/journals#bedtime", icon: BookMarked },
+            { title: "Bedtime Connection Log", desc: "5-min bedtime memory keeper", href: "/journals/bedtime-connection-journal", icon: BookMarked },
             { title: "100-Book Milestone Chart", desc: "Passport stamps & rating scale", href: "/journals#100books", icon: Star },
-            { title: "Feelings & Empathy Diary", desc: "Character mirrors for big feelings", href: "/journals#feelings", icon: Heart },
+            { title: "Feelings & Empathy Diary", desc: "Character mirrors for big feelings", href: "/journals/feelings-character-journal", icon: Heart },
           ],
         },
         {
@@ -163,7 +163,7 @@ export function Nav() {
           icon: Printer,
           items: [
             { title: "All Free Worksheets", desc: "Sound mats, phonics & word cards", href: "/printables", icon: Printer },
-            { title: "7-Day Family Reading Kit", desc: "Custom SVG/PDF instant generator", href: "/printables#kit", icon: Download },
+            { title: "7-Day Family Reading Kit", desc: "Custom SVG instant generator", href: "/printables#kit", icon: Download },
             { title: "Coloring Bookmarks", desc: "Print-and-cut animal bookmarks", href: "/printables?cat=Coloring", icon: Heart },
           ],
         },
@@ -174,7 +174,7 @@ export function Nav() {
       href: "/free-downloads",
       items: [
         { title: "All Free Downloads", desc: "Every free worksheet & activity", href: "/free-downloads", icon: Download },
-        { title: "7-Day Family Reading Kit", desc: "Custom SVG/PDF instant generator", href: "/printables#kit", icon: Printer },
+        { title: "7-Day Family Reading Kit", desc: "Custom SVG instant generator", href: "/printables#kit", icon: Printer },
         { title: "Christmas Printables", desc: "Festive phonics, mazes & games", href: "/printables", icon: Sparkles },
       ],
     },
