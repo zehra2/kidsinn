@@ -167,10 +167,7 @@ export default function ChristmasBookAdventPage() {
             The 24 days
           </h2>
           <p className="mt-2 max-w-[640px] text-[16px] leading-relaxed text-ink/75">
-            The full list, in order. Days 1–7 link to their full post — the
-            read-aloud note, the question to ask and the free worksheet. The
-            rest follow one a day until Christmas Eve. Bookmark this page.
-          </p>
+            The full list, in order. Every published day links to its full post. </p>
 
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {ADVENT_BOOKS.map((book) => (
