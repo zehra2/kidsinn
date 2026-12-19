@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Nav, Footer, SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "Terms of Use — BEST KidSbooks Shop",
+  title: "Terms of Use",
   description:
     "The terms for using bestkidbooks.online: how our free printables may be used, what our books and courses include, and the limits of the educational information on this site.",
   alternates: {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://bestkidbooks.online/terms",
     siteName: "BEST KidSbooks Shop",
-    title: "Terms of Use — BEST KidSbooks Shop",
+    title: "Terms of Use",
     description:
       "How our free printables may be used, what our books and courses include, and the limits of the educational information on this site.",
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terms of Use — BEST KidSbooks Shop",
+    title: "Terms of Use",
     description:
       "How our free printables may be used, what our books and courses include, and the limits of the educational information on this site.",
     images: ["/images/logo.png"],
