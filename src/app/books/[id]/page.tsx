@@ -125,7 +125,7 @@ export default async function BookDetailPage({
                   "price": book.price.replace("$", ""),
                   "priceCurrency": "USD",
                   "availability": "https://schema.org/InStock",
-                  "url": "https://bestkidbooks.online/shop"
+                  "url": "https://bestkidbooks.online/books"
                 }
               }
             ]
