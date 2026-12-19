@@ -2,7 +2,6 @@
 User-agent: *
 Allow: /
 Disallow: /api/private/
-Disallow: /_next/
 
 # Allow AI & LLM Search Crawlers
 User-agent: GPTBot
