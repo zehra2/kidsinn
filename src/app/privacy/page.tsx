@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Nav, Footer, SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — BEST KidSbooks Shop",
+  title: "Privacy Policy",
   description:
     "How BEST KidSbooks Shop handles your data: what we collect (parent emails, anonymous analytics), what we never collect (any child data), how Google Analytics and AdSense work here, and your rights under COPPA.",
   alternates: {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://bestkidbooks.online/privacy",
     siteName: "BEST KidSbooks Shop",
-    title: "Privacy Policy — BEST KidSbooks Shop",
+    title: "Privacy Policy",
     description:
       "What we collect, what we never collect, and how Google Analytics and AdSense work on this site. Written for parents, not lawyers.",
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privacy Policy — BEST KidSbooks Shop",
+    title: "Privacy Policy",
     description:
       "What we collect, what we never collect, and how Google Analytics and AdSense work on this site.",
     images: ["/images/logo.png"],
